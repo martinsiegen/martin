@@ -1,0 +1,41 @@
+/* ==========================================================================
+   Cookie Banner - DSGVO-konform
+   ========================================================================== */
+
+.cookie-banner {
+  @apply fixed bottom-0 left-0 right-0 z-50 bg-white shadow-2xl transform translate-y-full transition-transform duration-300;
+}
+
+.cookie-banner.is-visible {
+  @apply translate-y-0;
+}
+
+.cookie-banner__container {
+  @apply w-full px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 py-4 md:py-6;
+}
+
+.cookie-banner__inner {
+  @apply max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4;
+}
+
+.cookie-banner__text {
+  @apply text-sm text-primary/80 text-center md:text-left flex-1;
+}
+
+.cookie-banner__link {
+  @apply text-accent hover:text-accent-hover underline transition-colors;
+}
+
+.cookie-banner__buttons {
+  @apply flex flex-wrap items-center justify-center gap-3;
+}
+
+.cookie-banner__btn-accept {
+  @apply px-6 py-2 bg-accent text-white text-sm font-semibold rounded
+         hover:bg-accent-hover transition-colors focus:outline-none focus:ring-2 focus:ring-accent;
+}
+
+.cookie-banner__btn-decline {
+  @apply px-6 py-2 bg-gray-200 text-primary text-sm font-semibold rounded
+         hover:bg-gray-300 transition-colors focus:outline-none focus:ring-2 focus:ring-gray-400;
+}
